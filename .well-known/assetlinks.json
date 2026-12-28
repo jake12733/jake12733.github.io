@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.jake12733.dominionobject",
+        "sha256_cert_fingerprints": ["31:08:0D:C7:03:F5:64:9A:B0:93:3F:FB:26:92:C4:45:52:1D:33:A1:DA:24:9D:CF:51:73:4D:41:4C:18:F5:E2"]
+      }
+    }]
